@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env*.local
+!.env.example
+
+# Local embedded Postgres (PGlite) data
+.data/
+
+# Testing & eval artifacts
+coverage/
+eval-results/latest-raw.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.vscode/
+.idea/

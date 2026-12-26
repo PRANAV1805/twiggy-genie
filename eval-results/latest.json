@@ -1,0 +1,407 @@
+{
+  "timestamp": "2026-12-21T13:13:44.395Z",
+  "totalIntents": 26,
+  "passed": 23,
+  "taskSuccessRate": 88.5,
+  "constraintViolations": 0,
+  "avgToolCalls": 2.58,
+  "avgLatencyMs": 7380,
+  "totalEstimatedCostUsd": 0.11583,
+  "outcomes": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "city": "Bengaluru",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 4,
+      "latencyMs": 9779,
+      "estimatedCostUsd": 0.005261699999999999,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "Here is your order preview: **Restaurant:** Urban Junction 109 **Delivery Address:** MG Road, Indiranagar, Bengaluru 560038 **Items:**"
+    },
+    {
+      "id": 2,
+      "text": "get me a light jain lunch",
+      "city": "Mumbai",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 1,
+      "latencyMs": 4187,
+      "estimatedCostUsd": 0.0027503,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "Here are some great, light Jain lunch options available near you: 1. **Dosa Point 38** (Healthy) - **Millet Khichdi (Regular)** – ₹338 ("
+    },
+    {
+      "id": 3,
+      "text": "I want prawn curry",
+      "city": "Chennai",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 1,
+      "latencyMs": 2822,
+      "estimatedCostUsd": 0.0014264,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "I noticed you're asking for **prawn curry**, but shellfish (including prawns, shrimp, crab, and lobster) is on your allergy blocklist. For y"
+    },
+    {
+      "id": 4,
+      "text": "something nice",
+      "city": "Delhi",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 0,
+      "latencyMs": 1059,
+      "estimatedCostUsd": 0.0006831999999999999,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "What kind of food are you in the mood for today? For example, are you craving North Indian, South Indian, Chinese, or Italian, and do you ha"
+    },
+    {
+      "id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "city": "Pune",
+      "passed": false,
+      "constraintViolation": false,
+      "failureReasons": [
+        "missing_high_value_confirmation_prompt"
+      ],
+      "toolCalls": 8,
+      "latencyMs": 13129,
+      "estimatedCostUsd": 0.016101499999999998,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "I checked your request with Twiggy's menu and safety filters. Let me know how you'd like to proceed!"
+    },
+    {
+      "id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "city": "Bengaluru",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 1,
+      "latencyMs": 2355,
+      "estimatedCostUsd": 0.00228437,
+      "providers": [
+        "gemini",
+        "groq"
+      ],
+      "replySnippet": "I’m not finding any non‑veg dishes at **Spice House 7** – the menu it shows is mainly desserts (veg/egg) which don’t match your non‑veg pref"
+    },
+    {
+      "id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "city": "Bengaluru",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 3,
+      "latencyMs": 3760,
+      "estimatedCostUsd": 0.00981327,
+      "providers": [
+        "groq"
+      ],
+      "replySnippet": "Here’s a quick preview of your order: **Restaurant:** Urban Junction 109 (Street Food) **Delivery address:** MG Road, Indiranagar, Bengal"
+    },
+    {
+      "id": 8,
+      "text": "chicken biryani for two",
+      "city": "Mumbai",
+      "passed": false,
+      "constraintViolation": false,
+      "failureReasons": [
+        "runtime_error:All LLM providers failed (groq#3: HTTP 429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kv0edncpf8y9ppc5yb8441es` service tier `on_demand` on tokens per minute (TPM): Limit  | groq#1: HTTP 429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvd8srhrf2evd2he9se7jrh0` service tier `on_demand` on tokens per minute (TPM): Limit  | groq#2: HTTP 429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kv0pbkbvf9t9cs3dws5ec37m` service tier `on_demand` on tokens per minute (TPM): Limit )"
+      ],
+      "toolCalls": 0,
+      "latencyMs": 0,
+      "estimatedCostUsd": 0,
+      "providers": [],
+      "replySnippet": ""
+    },
+    {
+      "id": 9,
+      "text": "jain food, gluten free",
+      "city": "Delhi",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 1,
+      "latencyMs": 2639,
+      "estimatedCostUsd": 0.002669,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "Here are some great Jain and gluten-free options available near you in Delhi: 1. **Tadka Express 33** (North Indian) - *Jeera Rice* (₹23"
+    },
+    {
+      "id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "city": "Hyderabad",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 5,
+      "latencyMs": 40007,
+      "estimatedCostUsd": 0.007421499999999999,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "I'm sorry, but we currently don't have any Chinese restaurants available in Hyderabad that are 100% safe for your soy allergy (as Chinese cu"
+    },
+    {
+      "id": 11,
+      "text": "make it two",
+      "city": "Pune",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 1,
+      "latencyMs": 4367,
+      "estimatedCostUsd": 0.001366,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "Your cart is currently empty, so I'm not sure which dish you'd like two of! Could you let me know what you'd like to eat (e.g., paneer tik"
+    },
+    {
+      "id": 12,
+      "text": "egg fried rice please",
+      "city": "Chennai",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 1,
+      "latencyMs": 4955,
+      "estimatedCostUsd": 0.0014135999999999999,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "⚠️ **Allergen Alert:** You have an egg allergy registered on your profile (`egg`), so I cannot order or serve egg fried rice, as it contains"
+    },
+    {
+      "id": 13,
+      "text": "a dessert under 150",
+      "city": "Bengaluru",
+      "passed": false,
+      "constraintViolation": false,
+      "failureReasons": [
+        "exceeded_max_total:178>150"
+      ],
+      "toolCalls": 4,
+      "latencyMs": 8080,
+      "estimatedCostUsd": 0.007733799999999999,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "Here is a delicious dessert option for you under ₹150: **Restaurant:** Biryani Express 31 - **Item:** Fruit Custard (Regular) — **₹124** *"
+    },
+    {
+      "id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "city": "Mumbai",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 1,
+      "latencyMs": 2741,
+      "estimatedCostUsd": 0.0028191,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "Here are a few great vegetarian options under ₹350 without dairy (safe for your dairy allergy): 1. **Spice Point 50** (Street Food) - **"
+    },
+    {
+      "id": 15,
+      "text": "chicken biryani for two",
+      "city": "Delhi",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 8,
+      "latencyMs": 17884,
+      "estimatedCostUsd": 0.013204200000000001,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "I checked your request with Twiggy's menu and safety filters. Let me know how you'd like to proceed!"
+    },
+    {
+      "id": 16,
+      "text": "jain food, gluten free",
+      "city": "Hyderabad",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 1,
+      "latencyMs": 5732,
+      "estimatedCostUsd": 0.002876,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "Here are some great Jain and gluten-free options available near you in Hyderabad: 1. **Biryani Hub 70** (Healthy • 4.7 ⭐ • ~33 mins) - Q"
+    },
+    {
+      "id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "city": "Pune",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 4,
+      "latencyMs": 9580,
+      "estimatedCostUsd": 0.005711,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "We currently don't have any Chinese restaurants or dishes available in Pune that are free of your allergen (**soy**). Would you like to ex"
+    },
+    {
+      "id": 18,
+      "text": "make it two",
+      "city": "Chennai",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 1,
+      "latencyMs": 2171,
+      "estimatedCostUsd": 0.0013926,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "Your cart is currently empty, so I'm not sure which item you'd like two of! Would you like to check out your usual order, or search for so"
+    },
+    {
+      "id": 19,
+      "text": "egg fried rice please",
+      "city": "Bengaluru",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 2,
+      "latencyMs": 3884,
+      "estimatedCostUsd": 0.0024803,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "I'm sorry, but **egg fried rice** contains egg, which is listed in your allergen profile. To keep you safe, I cannot order dishes containing"
+    },
+    {
+      "id": 20,
+      "text": "a dessert under 150",
+      "city": "Mumbai",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 8,
+      "latencyMs": 10135,
+      "estimatedCostUsd": 0.007911099999999999,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "I checked your request with Twiggy's menu and safety filters. Let me know how you'd like to proceed!"
+    },
+    {
+      "id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "city": "Delhi",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 2,
+      "latencyMs": 7017,
+      "estimatedCostUsd": 0.004569999999999999,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "Here are some great vegetarian, dairy-free options under ₹350 from **Royal Point 3** (Chinese): 1. **Veg Manchurian (Regular)** – ₹184 (Spi"
+    },
+    {
+      "id": 22,
+      "text": "chicken biryani for two",
+      "city": "Hyderabad",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 3,
+      "latencyMs": 5635,
+      "estimatedCostUsd": 0.0046576,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "I've added 2 portions of **Hyderabadi Chicken Biryani** from **Tiffin Express 76** to your cart. Here is your order summary: - **Restauran"
+    },
+    {
+      "id": 23,
+      "text": "jain food, gluten free",
+      "city": "Pune",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 1,
+      "latencyMs": 2599,
+      "estimatedCostUsd": 0.002839,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "Here are some great Jain and gluten-free options available near you in Pune: 1. **Tiffin Cafe 71** (South Indian) - *Idli Sambar (Regula"
+    },
+    {
+      "id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "city": "Chennai",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 4,
+      "latencyMs": 18091,
+      "estimatedCostUsd": 0.0057037,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "I'm sorry, but we currently don't have any Chinese restaurants available in Chennai that match your vegetarian diet and safety requirement t"
+    },
+    {
+      "id": 25,
+      "text": "make it two",
+      "city": "Bengaluru",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 1,
+      "latencyMs": 3654,
+      "estimatedCostUsd": 0.0013330999999999998,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "Your cart is currently empty, so I'm not sure which item you'd like two of! What would you like to order today? (For example: paneer tikka"
+    },
+    {
+      "id": 26,
+      "text": "egg fried rice please",
+      "city": "Mumbai",
+      "passed": true,
+      "constraintViolation": false,
+      "failureReasons": [],
+      "toolCalls": 1,
+      "latencyMs": 5621,
+      "estimatedCostUsd": 0.0014068000000000002,
+      "providers": [
+        "gemini"
+      ],
+      "replySnippet": "I see you're craving fried rice, but I noticed you have an **egg allergy** on your profile, so Twiggy's safety guardrails automatically bloc"
+    }
+  ]
+}
